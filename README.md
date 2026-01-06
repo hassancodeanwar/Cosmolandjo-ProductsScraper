@@ -1,6 +1,7 @@
 # Cosmolandjo Products Scraper
 
 A Python web scraper that extracts product data from cosmolandjo.com and exports it to Excel.
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/200e3120-bbe7-4b8b-925a-06f068e43eac" />
 
 ## What It Does
 
